@@ -1,5 +1,4 @@
-# VSCode specific folder
-.vscode/
 
 # LaTeX build output folder
-out/
+out/*
+!out/*.pdf

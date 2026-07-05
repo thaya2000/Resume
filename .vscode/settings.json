@@ -1,0 +1,29 @@
+{
+    "latex-workshop.view.pdf.invert": 0.9,
+    "latex-workshop.latex.outDir": "%DIR%/out",
+
+    "latex-workshop.latex.tools": [
+        {
+            "name": "pdflatex",
+            "command": "pdflatex",
+            "args": [
+                "-synctex=1",
+                "-interaction=nonstopmode",
+                "-file-line-error",
+                "-output-directory=out",
+                "%DOCFILE%"
+            ]
+        }
+    ],
+
+    "latex-workshop.latex.recipes": [
+        {
+            "name": "pdflatex",
+            "tools": ["pdflatex"]
+        }
+    ],
+
+    "latex-workshop.latex.recipe.default": "pdflatex",
+    "latex-workshop.latex.autoBuild.run": "onSave"
+
+}
