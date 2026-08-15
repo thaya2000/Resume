@@ -2,3 +2,5 @@
 # LaTeX build output folder
 out/*
 !out/*.pdf
+.vscode
+

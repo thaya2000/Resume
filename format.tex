@@ -17,11 +17,21 @@
 \usepackage{tikz}
 \usepackage{fontawesome5}
 
-\input glyphtounicode
-\pdfgentounicode=1
+% %------------------ FONT (XeLaTeX) ------------------
+% \usepackage{fontspec}
+% \setmainfont{Poppins}
+% \urlstyle{same}
 
-%------------------ FONT ------------------
-\usepackage[default]{sourcesanspro}
+%------------------ FONT (XeLaTeX) ------------------
+\usepackage{fontspec}
+\setmainfont{CharterBT}[
+  Path = fonts/CharterBT/,
+  Extension = .otf,
+  UprightFont = *-Roman,
+  BoldFont = *-Bold,
+  ItalicFont = *-Italic,
+  BoldItalicFont = *-BoldItalic
+]
 \urlstyle{same}
 
 %------------------ COLORS ------------------
@@ -57,4 +67,3 @@
 \renewcommand{\ULdepth}{2pt}
 
 \setlength{\footskip}{4.5pt}
-
