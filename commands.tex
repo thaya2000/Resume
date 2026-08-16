@@ -6,17 +6,7 @@
 % Basic bullet item
 %-----------------------------------------------------
 \newcommand{\resumeItem}[1]{
-  \item\small\textcolor{BodyColor}{#1}
-}
-
-%-----------------------------------------------------
-% Item list (for resumeItem)
-%-----------------------------------------------------
-\newcommand{\resumeItemListStart}{
-  \begin{itemize}[rightmargin=0.11in]
-}
-\newcommand{\resumeItemListEnd}{
-  \end{itemize}
+  \item\normalsize\textcolor{BodyColor}{#1}
 }
 
 %-----------------------------------------------------
@@ -25,9 +15,9 @@
 \newcommand{\resumeSectionType}[3]{
   \item
   \begin{tabular*}{0.96\textwidth}[t]{
-    p{0.20\linewidth} p{0.02\linewidth} p{0.78\linewidth}
+    p{0.25\linewidth} p{0.05\linewidth} p{0.70\linewidth}
   }
-    \textbf{#1} & #2 & \textcolor{BodyColor}{#3}
+    \textbf{\textcolor{HeadingColor}{#1}} & #2 & \textcolor{BodyColor}{#3}
   \end{tabular*}
   \vspace{-2pt}
 }
@@ -37,7 +27,7 @@
 %-----------------------------------------------------
 \newcommand{\resumeTrioHeading}[3]{
   \item
-  \small{
+  \normalsize {
     \begin{tabular*}{0.96\textwidth}[t]{
       l@{\extracolsep{\fill}} c@{\extracolsep{\fill}} r
     }
@@ -90,8 +80,19 @@
 % Heading List (for experience, referees, etc.)
 %-----------------------------------------------------
 \newcommand{\resumeHeadingListStart}{
-  \begin{itemize}[leftmargin=0.15in, label={}]
+  \begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt, topsep=0pt]
 }
 \newcommand{\resumeHeadingListEnd}{
+  \end{itemize}
+}
+
+
+%-----------------------------------------------------
+% Item list (for resumeItem)
+%-----------------------------------------------------
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[rightmargin=0.11in, itemsep=2pt, topsep=0pt]
+}
+\newcommand{\resumeItemListEnd}{
   \end{itemize}
 }

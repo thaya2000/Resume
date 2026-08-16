@@ -50,9 +50,9 @@
 
 \setlength{\tabcolsep}{0in}
 
-\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\oddsidemargin}{-0.6in}
 \addtolength{\topmargin}{-0.5in}
-\addtolength{\textwidth}{1.0in}
+\addtolength{\textwidth}{1.2in}
 \addtolength{\textheight}{1.0in}
 
 \raggedbottom{}
@@ -60,8 +60,10 @@
 
 %------------------ SECTION STYLE ------------------
 \titleformat{\section}
-  {\bfseries\LARGE\color{HeadingColor}}{}
-  {0em}{}[{\titlerule[2pt]}]
+  {\bfseries\Large\color{HeadingColor}}{}
+  {0em}{}[{{\vspace{-0.5pt}\titlerule[0.5pt]}}]
+
+\titlespacing*{\section}{0pt}{12pt}{6pt}
 
 %------------------ BULLETS ------------------
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
