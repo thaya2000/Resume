@@ -37,10 +37,11 @@
 
 \setlength{\tabcolsep}{0in}
 
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\topmargin}{-0.5in}
-\addtolength{\textwidth}{1.0in}
-\addtolength{\textheight}{1.0in}
+% margins are set in spacing.tex (fullpage starts from 1in on every side)
+\addtolength{\oddsidemargin}{\dimexpr\marginLeft-1in\relax}
+\addtolength{\topmargin}{\dimexpr\marginTop-1in\relax}
+\addtolength{\textwidth}{\dimexpr 2in-\marginLeft-\marginRight\relax}
+\addtolength{\textheight}{\dimexpr 2in-\marginTop-\marginBottom\relax}
 
 \raggedbottom{}
 \raggedright{}
