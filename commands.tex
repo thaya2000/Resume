@@ -19,7 +19,7 @@
   }
     \textbf{\textcolor{HeadingColor}{#1}} & #2 & \textcolor{BodyColor}{#3}
   \end{tabular*}
-  \vspace{-2pt}
+  \vspace{\gapSkillRows}
 }
 
 %-----------------------------------------------------
@@ -80,7 +80,7 @@
 % Heading List (for experience, referees, etc.)
 %-----------------------------------------------------
 \newcommand{\resumeHeadingListStart}{
-  \begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt, topsep=0pt]
+  \begin{itemize}[leftmargin=0.15in, label={}, itemsep=\gapBetweenEntries, topsep=0pt]
 }
 \newcommand{\resumeHeadingListEnd}{
   \end{itemize}
@@ -91,7 +91,7 @@
 % Item list (for resumeItem)
 %-----------------------------------------------------
 \newcommand{\resumeItemListStart}{
-  \begin{itemize}[rightmargin=0.11in, itemsep=2pt, topsep=0pt]
+  \begin{itemize}[rightmargin=0.11in, itemsep=\gapBetweenBullets, topsep=0pt]
 }
 \newcommand{\resumeItemListEnd}{
   \end{itemize}
